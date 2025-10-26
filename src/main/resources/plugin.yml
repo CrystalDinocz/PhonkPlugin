@@ -1,0 +1,7 @@
+name: phonkplugin
+version: '1.0-SNAPSHOT'
+main: org.cyril.phonkplugin.Phonkplugin
+api-version: '1.21'
+commands:
+  phonk:
+    usage: /phonk percentage 0-100
